@@ -1,0 +1,8 @@
+{
+  "HOME": {
+    "TITLE": "Welcome to Ionic 8",
+    "DESCRIPTION": "This is a modern mobile application using Standalone Components and dynamic real-time translation.",
+    "SELECT_LANG": "Select Language",
+    "BUTTON_SAVE": "Save Changes"
+  }
+}
