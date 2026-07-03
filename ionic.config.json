@@ -1,0 +1,7 @@
+{
+  "name": "i18n",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
